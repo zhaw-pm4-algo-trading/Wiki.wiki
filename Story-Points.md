@@ -31,7 +31,7 @@ https://github.com/zhaw-pm4-algo-trading/Documentation/issues/4
 As a user, I want to use one strategy for one asset.
 https://github.com/zhaw-pm4-algo-trading/Documentation/issues/2
 
-s a user, I want to view price charts for my selected assets so I can monitor market movements.
+As a user, I want to view price charts for my selected assets so I can monitor market movements.
 https://github.com/zhaw-pm4-algo-trading/Documentation/issues/12
 
 
