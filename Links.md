@@ -20,6 +20,7 @@ GitHub PM4   Übersicht | https://github.zhaw.ch/meea/Software_Projekt_4
 -- | --
 GitHub VM | https://github.zhaw.ch/InIT-PM4
 Dev Container IDE | https://containers.dev/
+Quantr | http://quantr.feraxit.ch/assets
 
 
 
