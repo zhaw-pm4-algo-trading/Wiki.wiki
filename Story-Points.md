@@ -17,5 +17,6 @@ Each story point estimation is based on:
 All user stories can be found here https://github.com/orgs/zhaw-pm4-algo-trading/projects/1
 
 Status:
+
 ![grafik](https://github.com/user-attachments/assets/854abb17-15b1-440c-8e00-72564ef3ec8c)
 
