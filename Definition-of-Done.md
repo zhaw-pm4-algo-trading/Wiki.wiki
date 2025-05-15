@@ -1,5 +1,5 @@
 ### Unit tests pass with required coverage (65% or higher)
-All functionalities must have corresponding unit tests, achieving a code coverage of at least 85%. This ensures code reliability, helps detect regressions early, and maintains high software quality over time.
+All functionalities must have corresponding unit tests, achieving a code coverage of at least 65%. This ensures code reliability, helps detect regressions early, and maintains high software quality over time.
 
 
 ### More negative than positive tests (edge cases, etc.)
